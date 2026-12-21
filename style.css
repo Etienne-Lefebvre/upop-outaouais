@@ -1,9 +1,9 @@
 @font-face { font-family: "Montserrat Alternates"; src: url(fonts/montserrat-alternates-800i.woff2) format("woff2"); font-weight: 800; font-style: italic; font-display: swap; }
 @font-face { font-family: "Sofia Sans"; src: url(fonts/sofia-sans-var.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
 
-/* Couleurs prises dans le logo : kraft, bleu de la bulle, jaune de l'ampoule, vert du pinceau */
+/* Couleurs prises dans le logo et la bannière : kraft, bleu et mauve des bulles, jaune de l'ampoule, vert du pinceau */
 :root {
-  --kraft: #cea27b; --bleu: #37aae9; --jaune: #ffc62e; --vert: #0a5f1b; --blanc: #fff; --nuit: #08243a;
+  --kraft: #cea27b; --bleu: #37aae9; --jaune: #ffc62e; --vert: #0a5f1b; --mauve: #b480c0; --blanc: #fff; --nuit: #08243a;
   --titre: "Montserrat Alternates", "Trebuchet MS", sans-serif; --texte: "Sofia Sans", "Segoe UI", sans-serif;
   --bord: clamp(1rem, 4vw, 4rem); --vide: clamp(3.5rem, 7.5vw, 6.5rem);
 }
@@ -78,6 +78,7 @@ time { font-variant-numeric: lining-nums; }
 .bande { position: relative; padding: var(--vide) var(--bord); }
 .bande.verte { background: var(--vert); color: #fff; }
 .bande.jaune { background: var(--jaune); }
+.bande.mauve { background: var(--mauve); }
 .bande.nuit { background: var(--nuit); color: #fff; }
 .queue::after { content: ""; position: absolute; left: calc(var(--bord) + 62px); top: calc(100% - 1px); width: 82px; height: 56px; background: inherit; clip-path: polygon(0 0, 100% 0, 0 100%); z-index: 1; }
 .deux { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.6rem clamp(2rem, 6vw, 6rem); }
@@ -85,6 +86,23 @@ time { font-variant-numeric: lining-nums; }
 .prose p + p { margin-top: 1em; }
 .prose .fort { font-size: 1.5rem; line-height: 1.4; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem 1rem; margin-top: 1.6rem; }
+
+/* Le groupe de la bannière, debout sur la bande suivante */
+.debout { padding-top: 2rem; padding-bottom: 0; }
+.debout .prose { padding-bottom: var(--vide); }
+.gauche { display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; }
+.groupe { width: 100%; max-width: 750px; }
+
+/* À propos */
+.slogan span { display: inline-block; }
+.mission { margin-top: 2rem; display: grid; gap: 0 clamp(2rem, 6vw, 6rem); }
+.mission li { padding: 1.1rem max(0px, 100% - 58rem) 1.1rem 0; border-top: 2px solid rgba(255,255,255,.45); font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.35; font-weight: 600; }
+.valeurs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem clamp(2rem, 6vw, 6rem); }
+.jaune.valeurs { padding-top: calc(var(--vide) + 1rem); }
+.valeurs h2 { font-size: clamp(1.8rem, 3.2vw, 2.7rem); margin-bottom: 1rem; }
+.valeurs > div > p { max-width: 34rem; }
+.valeurs ul { margin-top: .9rem; max-width: 36rem; }
+.valeurs li { padding: .7rem 0; border-top: 1.5px solid rgba(8,36,58,.42); }
 
 /* Cours récents : grands titres en liens */
 .recents { margin-top: 2rem; }
@@ -132,7 +150,10 @@ time { font-variant-numeric: lining-nums; }
 .montre-notes .note-ebauche { display: block; }
 
 @media (max-width: 940px) {
-  .affiche .dedans, .deux, .cours, .pied { grid-template-columns: minmax(0, 1fr); }
+  .affiche .dedans, .deux, .cours, .pied, .valeurs { grid-template-columns: minmax(0, 1fr); }
+  .gauche { display: contents; }
+  .debout .prose { padding-bottom: 1rem; }
+  .debout .groupe { order: 3; justify-self: center; }
   .dates { padding-top: 0; }
   .affiche .dedans { padding-top: 4.2rem; }
 }
@@ -143,6 +164,7 @@ time { font-variant-numeric: lining-nums; }
   .tete nav { width: 100%; }
   .tete nav ul { justify-content: space-between; gap: .1rem .9rem; }
   .bulle { margin-top: 4.6rem; }
+  .titre-page .slogan { font-size: 2.1rem; }
   .ampoule, .titre-page .ampoule { width: 84px; top: -72px; right: 5%; }
   .affiche .dedans { padding-top: 2.7rem; }
   .dedans, .bulle::before { border-radius: 22px; }

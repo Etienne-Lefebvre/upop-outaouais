@@ -6,6 +6,7 @@ colors:
   bleu: "#37aae9"
   jaune: "#ffc62e"
   vert: "#0a5f1b"
+  mauve: "#b480c0"
   blanc: "#ffffff"
   nuit: "#08243a"
 typography:
@@ -43,7 +44,8 @@ Le logo donne tout : papier kraft, bulle bleue, ampoule jaune, coup de pinceau v
 
 ## Colors
 - Le kraft texturé est le fond de toutes les pages. Le bleu est réservé aux bulles.
-- Texte nuit sur kraft, bleu et jaune. Texte blanc sur vert et nuit. Le blanc sur bleu manque de contraste : il sert seulement au numéro de la prochaine séance, qui a une ombre nuit.
+- Le mauve de la bannière sert à une seule bande, au bas de la page À propos.
+- Texte nuit sur kraft, bleu, jaune et mauve. Texte blanc sur vert et nuit. Le blanc sur bleu manque de contraste : il sert seulement au numéro de la prochaine séance, qui a une ombre nuit.
 
 ## Typography
 Montserrat Alternates 800 italique pour les titres et les dates, parce que ses rondeurs rappellent les lettres du logo. Sofia Sans pour le reste.
@@ -61,8 +63,9 @@ Bulle à coins de 30 px avec une queue en bas à gauche. La même queue relie la
 - **Affiche** : titre du cours, coup de pinceau, lieu, trois dates. La prochaine séance a un numéro blanc, et les séances passées sont barrées.
 - **Cours passé** : titre et lieu à gauche, séances à droite.
 - **Épisode** : bouton d'écoute, cours, séance.
+- **Groupe** : l'illustration de la bannière, sur kraft seulement, les pieds posés sur la bande verte.
 
 ## Do's and Don'ts
 - Une seule bulle bleue par page, en haut.
 - L'animation (pinceau, puis ampoule) joue une seule fois, à l'accueil.
-- Ne jamais écrire « gratuit » ou « sans inscription » tant que l'équipe ne l'a pas confirmé.
+- La gratuité vient du document de vision. Ne pas écrire « sans inscription » tant que l'équipe ne l'a pas confirmé.

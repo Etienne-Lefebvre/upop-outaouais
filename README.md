@@ -32,9 +32,9 @@ Dans WordPress, il faudra changer la catégorie d'un cours à la main quand il s
 
 1. Choisir une adresse : un nom de domaine propre à l'UPop, ou une section du site de Décroissance Outaouais.
 2. Répondre aux questions affichées dans l'ébauche.
-3. Obtenir le fichier original du logo. Celui de l'ébauche vient de l'image publique du groupe En commun, en basse résolution.
+3. Vérifier que les illustrations de la bannière peuvent être réutilisées sur un site web, et obtenir le logo sur fond transparent. Celui de l'ébauche a été détouré à partir du fichier JPG.
 4. Retirer la consigne `noindex` pour que le site soit trouvable.
 
 ## Provenance
 
-La description de l'UPop vient de sa page publique sur En commun. Les polices Montserrat Alternates et Sofia Sans sont sous licence libre SIL Open Font License.
+La vision, la mission, les fondements et le fonctionnement viennent du document de vision du 18 octobre 2026. Les deux slogans, le logo et l'illustration du groupe viennent de la bannière et du logo de l'UPop. Les polices Montserrat Alternates et Sofia Sans sont sous licence libre SIL Open Font License.
