@@ -141,6 +141,7 @@ time { font-variant-numeric: lining-nums; }
 .pied .petit { margin-top: 1rem; max-width: 30em; }
 .pied ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .2rem 2rem; align-content: start; }
 .pied li a { display: inline-block; padding: .4rem 0; font-weight: 700; }
+.courriel { overflow-wrap: anywhere; }
 
 /* Notes d'ébauche */
 .ebauche { background: var(--nuit); color: #fff; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1.5rem; padding: .3rem var(--bord); font-size: 1.02rem; }

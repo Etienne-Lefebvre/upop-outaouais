@@ -13,7 +13,7 @@
   const passee = s => s.date !== "" && s.date < auj;
   const derniere = c => c.seances.map(s => s.date).sort().pop() || "";
   const premiere = c => c.seances.map(s => s.date).filter(Boolean).sort()[0] || "";
-  const FB = "https://www.facebook.com/decroissance.outaouais", COMMUN = "https://passerelles.encommun.io/c/upop-outaouais/";
+  const FB = "https://www.facebook.com/upopoutaouais", COMMUN = "https://passerelles.encommun.io/c/upop-outaouais/";
 
   const cours = window.COURS || [];
   const actifs = cours.filter(c => derniere(c) >= auj).sort((a, b) => premiere(a).localeCompare(premiere(b)));
