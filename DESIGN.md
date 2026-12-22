@@ -45,7 +45,7 @@ Le logo donne tout : papier kraft, bulle bleue, ampoule jaune, coup de pinceau v
 ## Colors
 - Le kraft texturé est le fond de toutes les pages. Le bleu est réservé aux bulles.
 - Le mauve de la bannière sert à une seule bande, au bas de la page À propos.
-- Texte nuit sur kraft, bleu, jaune et mauve. Texte blanc sur vert et nuit. Le blanc sur bleu manque de contraste : il sert seulement au numéro de la prochaine séance, qui a une ombre nuit.
+- Texte nuit sur kraft, bleu, jaune et mauve. Texte blanc sur vert et nuit. Jamais de texte blanc sur le bleu, qui manque de contraste (2,6 pour 1). Le numéro de la prochaine séance est nuit sur une étiquette blanche.
 
 ## Typography
 Montserrat Alternates 800 italique pour les titres et les dates, parce que ses rondeurs rappellent les lettres du logo. Sofia Sans pour le reste.
@@ -60,7 +60,7 @@ Une seule ombre : la feuille blanche décalée de 10 px derrière la bulle, comm
 Bulle à coins de 30 px avec une queue en bas à gauche. La même queue relie la section verte à la section jaune.
 
 ## Components
-- **Affiche** : titre du cours, coup de pinceau, lieu, trois dates. La prochaine séance a un numéro blanc, et les séances passées sont barrées.
+- **Affiche** : titre du cours, coup de pinceau, lieu, trois dates. La prochaine séance a son numéro sur une étiquette blanche, et les séances passées sont barrées.
 - **Cours passé** : titre et lieu à gauche, séances à droite.
 - **Épisode** : bouton d'écoute, cours, séance.
 - **Groupe** : l'illustration de la bannière, sur kraft seulement, les pieds posés sur la bande verte.

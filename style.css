@@ -57,7 +57,7 @@ time { font-variant-numeric: lining-nums; }
 .dates time b { display: block; font-size: 4.1rem; line-height: .86; letter-spacing: -.05em; }
 .dates time span { display: block; font: 400 1.08rem/1.2 var(--texte); letter-spacing: 0; margin-top: .35rem; }
 .dates h2 { font-size: 1.5rem; line-height: 1.12; margin-bottom: .2rem; }
-.dates .suivante time b { color: #fff; text-shadow: 3px 3px 0 var(--nuit); }
+.dates .suivante time b { width: max-content; margin: -.08em 0 .1em -.12em; padding: .08em .16em .1em .1em; background: #fff; border-radius: .2em; }
 .dates .passee time, .dates .passee h2 { text-decoration: line-through; text-decoration-thickness: 3px; }
 .liens { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; font-weight: 700; margin-top: .25rem; }
 .liens a { padding: .2rem 0; }
@@ -164,6 +164,7 @@ time { font-variant-numeric: lining-nums; }
   .tete nav { width: 100%; }
   .tete nav ul { justify-content: space-between; gap: .1rem .9rem; }
   .bulle { margin-top: 4.6rem; }
+  .quand-ebauche { display: none; }
   .titre-page .slogan { font-size: 2.1rem; }
   .ampoule, .titre-page .ampoule { width: 84px; top: -72px; right: 5%; }
   .affiche .dedans { padding-top: 2.7rem; }

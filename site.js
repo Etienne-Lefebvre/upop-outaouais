@@ -72,8 +72,8 @@
 
   /* ---------- balado ---------- */
   const balado = document.querySelector("[data-balado]");
-  if (balado) balado.innerHTML = finis.flatMap(c => c.seances.filter(s => s.date).map(s => ({ c, s }))).sort((a, b) => b.s.date.localeCompare(a.s.date))
-    .map(({ c, s }) => `<li${s.balado ? "" : ' class="attente"'}><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M19 15.500 34 24 19 32.500Z"/></svg><div><h3>${esc(c.titre)}</h3><p>${esc(s.titre)}, ${num(s)} ${esc(f(s, { month: "long", year: "numeric" }))}</p></div>${s.balado ? `<a class="bouton" href="${esc(s.balado)}">Écouter</a>` : "<span>Enregistrement à confirmer</span>"}</li>`).join("");
+  if (balado) balado.innerHTML = finis.filter(c => !c.sansBalado).flatMap(c => c.seances.filter(s => s.date).map(s => ({ c, s }))).sort((a, b) => b.s.date.localeCompare(a.s.date))
+    .map(({ c, s }) => `<li${s.balado ? "" : ' class="attente"'}><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M19 15.500 34 24 19 32.500Z"/></svg><div><h3>${esc(c.titre)}</h3><p>${esc(s.titre)}, ${num(s)} ${esc(f(s, { month: "long", year: "numeric" }))}</p></div>${s.balado ? `<a class="bouton" href="${esc(s.balado)}">Écouter</a>` : "<span>Enregistrement à venir</span>"}</li>`).join("");
 
   /* ---------- notes d'ébauche (à retirer au moment du passage à WordPress) ---------- */
   const notes = document.querySelectorAll(".note-ebauche"), btn = document.querySelector("[data-ebauche]");

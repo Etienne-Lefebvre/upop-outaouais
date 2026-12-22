@@ -1,12 +1,13 @@
-/* COURS DE L'UPOP OUTAOUAIS (mise à jour : 13 décembre 2026)
+/* COURS DE L'UPOP OUTAOUAIS (mise à jour : 21 décembre 2026)
    C'est le seul fichier à modifier pour changer les cours.
    Un cours passe tout seul dans « Cours passés » le lendemain de sa dernière séance.
 
    date     : AAAA-MM-JJ. Laisser "" si l'information manque.
    contenu  : lien vers le contenu du cours sur En commun. Laisser "" en attendant.
-   balado   : lien vers l'enregistrement d'une séance. Laisser "" en attendant. */
+   balado   : lien vers l'enregistrement d'une séance. Laisser "" en attendant.
+   sansBalado : true si le cours ne sera pas dans le balado. */
 const TROQUET = { nom: "Le Troquet", adresse: "41 rue Laval, Gatineau (secteur Hull)" };
-const DERIVE = { nom: "À la Dérive", adresse: "1015 Jacques-Cartier, Gatineau (secteur Gatineau)" };
+const DERIVE = { nom: "À la Dérive", adresse: "1015 rue Jacques-Cartier, Gatineau (secteur Gatineau)" };
 
 window.COURS = [
   { id: "urbanisme", saison: "Hiver 2027",
@@ -36,10 +37,19 @@ window.COURS = [
     titre: "Se nourrir en Outaouais",
     sousTitre: "Un système alimentaire local, pour tous et en harmonie avec l’environnement", lieu: TROQUET, contenu: "",
     seances: [
-      { date: "", titre: "Séance 1", avec: "", facebook: "", balado: "" },
-      { date: "", titre: "Séance 2", avec: "", facebook: "", balado: "" },
-      { date: "2026-11-02", debut: "19:00", fin: "21:00", titre: "Séance 3",
+      { date: "2026-10-19", titre: "Portrait partiel du système alimentaire industriel", avec: "",
+        facebook: "https://www.facebook.com/events/1747973949839874", balado: "" },
+      { date: "2026-10-26", titre: "Le gaspillage, la faim et le droit à l’alimentation", avec: "",
+        facebook: "https://www.facebook.com/events/4652282441672737", balado: "" },
+      { date: "2026-11-02", debut: "19:00", fin: "21:00", titre: "Solutions de production locale et écologique",
         avec: "Léa Birochau, Maxime Lelièvre et Noémie Lebrun",
         agenda: "https://calendar.app.google/7g4MKfjFwxKpjtVk7", facebook: "https://www.facebook.com/share/1D2xo31hTS/", balado: "" }
+    ] },
+  { id: "decroissance", saison: "Printemps 2026", sansBalado: true,
+    titre: "La décroissance", lieu: TROQUET, contenu: "",
+    seances: [
+      { date: "2026-04-28", titre: "Démystifier la décroissance", avec: "", facebook: "https://www.facebook.com/events/1619681859353253", balado: "" },
+      { date: "2026-05-05", titre: "Penser au-delà du capitalisme", avec: "", facebook: "https://www.facebook.com/events/1455239602963164", balado: "" },
+      { date: "2026-05-12", titre: "L’action politique pour faire advenir la décroissance", avec: "", facebook: "https://www.facebook.com/events/1413140523342902", balado: "" }
     ] }
 ];
